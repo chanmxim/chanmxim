@@ -1,6 +1,6 @@
 # Quang Thanh [Max] Tran
 
-**Software Developer · Toronto, ON**
+**Software Engineer · Toronto, ON**
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/quang-thanh-tran-671030291/)
 
