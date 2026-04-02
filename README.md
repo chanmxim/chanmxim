@@ -11,4 +11,4 @@ I'm a passion-driven individual. I like to learn this and that, striving to be p
 
 My journey began with "Hello World" and grew into building my own world.
 
-I use arch btw. (˶ᵔ ᵕ ᵔ˶)
+I use arch btw. ( ꈍ◡ꈍ)
